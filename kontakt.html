@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Papirna postaja - Kontakt</title>
+<meta name="description" content="Kontaktni obrazec organizacije Papirna postaja.">
+<meta property="og:title" content="Papirna postaja - Kontakt">
+<meta property="og:description" content="Kontaktni obrazec organizacije Papirna postaja.">
+<link rel="stylesheet" href="slog.css">
+</head>
+
+<body>
+    <div class="stran">
+
+        <header class="glava">
+            <div class="znamka">PAPIRNA POSTAJA</div>
+                <nav class="meni">
+                     <a href="index.html">Domov</a>
+                     <a href="about.html">O nas</a>
+                      <a href="preference.html">Preference</a>
+                       <a href="kontakt.html" class="trenutna">Kontakt</a>
+            </nav>
+        </header>
+
+        <main class="vsebina">
+            <div class="uvod">
+                <h1>Kontakt</h1>
+                <form class="obrazec" action="mailto:info@papirnapostaja.si" method="post" enctype="text/plain">
+                    <label for="ime">Ime</label>
+                    <input type="text" id="ime" name="ime" required>
+
+                    <label for="eposta">E-pošta</label>
+                    <input type="email" id="eposta" name="eposta" required>
+
+                    <label for="sporocilo">Sporočilo</label>
+                    <textarea id="sporocilo" name="sporocilo" rows="4"></textarea>
+
+                    <button type="submit" class="gumb">Pošlji</button>
+                </form>
+            </div>
+        </main>
+         <footer class="noga"><p>Papirna postaja, Ljubljana | David Lavrič</p></footer>
+    </div>
+</body>
+</html>
