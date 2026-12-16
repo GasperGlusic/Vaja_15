@@ -1,0 +1,241 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #0b0b0d;
+    color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+.stran{
+    max-width: 1100px;
+    min-height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    border-left: 1px solid #222;
+    border-right: 1px solid #222;
+}
+
+.glava{
+    width: 220px;
+    padding-bottom: 24px;
+    padding-top: 24px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-right: 1px solid #222;
+    background-color: #101013;
+}
+
+.znamka{
+    font-family: "Courier New", monospace;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 24px;
+    padding-bottom: 6px;
+    padding-top: 6px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border: 1px solid #333;
+    text-align: center;
+}
+
+.meni{
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.meni a {
+    color:#aaa;
+    padding-bottom: 8px;
+    padding-top: 8px;
+    padding-left: 12px;
+    padding-right: 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.meni a:hover{
+    background-color: #1b1b20;
+    color: #fff;
+}
+
+.meni a.trenutna{
+    background-color: #221d12;
+    color: #f2c45a;
+    border: 1px solid #4d3d1a;
+}
+
+.vsebina{
+    flex:1;
+    min-width: 0;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.uvod{
+    background-color: #131317;
+    border: 1px solid #242429;
+    border-radius: 8px;
+    padding: 28px;
+}
+
+h1{
+    font-family: 'Courier New', monospace;
+    font-size: 32px;
+    color: #f2c45a;
+    margin-bottom: 14px;
+}
+
+h2{
+    font-family: 'Courier New', monospace;
+    font-size: 18px;
+    color: #f2c45a;
+    margin-bottom: 8px;
+}
+
+.uvod p{
+    margin-bottom: 16px;
+    color: #d4d4d4;
+}
+.gumb{
+    display: inline-block;
+    background-color: #f2c45a;
+    color: #111;
+    font-weight: bold;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 18px;
+    padding-right: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    text-decoration: none;
+    border: none;
+}
+
+.gumb-temen{
+    display: inline-block;
+    background-color: #1d1d22;
+    color: #fff;
+    font-family: 'Courier New', monospace;
+    font-weight: bold;
+    padding-bottom: 12px;
+    padding-top: 12px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border: 1px solid #3a3a42;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.dva-bloka{
+    display: flex; 
+    gap: 20px;
+}
+
+.dva-bloka .kartica{
+    flex: 1;
+}
+
+
+.tri-izbire{
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.tri-izbire .kartica{
+    flex: 1;
+}
+
+.kartica{
+    background-color: #131317;
+    border: 1px solid #242429;
+    border-radius: 8px;
+    padding: 22px;
+}
+
+.kartica p{
+color: #bbb;
+margin-bottom: 0;
+}
+
+
+.obrazec{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 420px;
+}
+
+.obrazec input, .obrazec textarea{
+    width: 100%;
+    padding: 10px;
+    background-color: #1a1a1f;
+    border: 1px solid #333;
+    border-radius: 6px;
+    color: #fff;
+    font-family: inherit;
+}
+
+
+.obrazec .gumb{
+    align-self: flex-start;
+    margin-top: 6px;
+}
+
+.noga{
+    width: 100%;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    border-top: 1px solid #222;
+    padding-left: 24px;
+    font-size: 14px;
+    color: #888;
+    background-color: #101013;
+    margin-top: auto;}
+
+    @media (max-width: 700px) {
+        .stran {
+            flex-direction: column;
+        }
+
+        .glava{
+            width: 100%;
+            border-bottom: 1px solid #222;
+            padding: 16px;
+        }
+        .znamka{
+            margin-bottom: 12px;
+        }
+
+        .meni{
+            flex-direction: row;
+            flex-wrap: wrap;
+        }
+
+        .vsebina{
+            padding: 16px;
+        }
+
+        .dva-bloka, .tri-izbire{
+            flex-direction: column;
+        }
+
+        .noga{
+            height: auto;
+            min-height: 54px;
+            padding-bottom: 14px;
+            padding-left: 16px;
+          }
+    }
